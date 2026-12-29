@@ -1,0 +1,70 @@
+name: Turf Tuner 버그 제보
+description: 잔디 모습, 설정 창, 단축키, 설치와 업데이트 문제를 제보합니다.
+title: "[버그] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        (게임 폴더)\BepInEx\LogOutput.log 를 함께 올려 주세요. GitHub는 첨부하는 순간 공개로 올라가므로, 파일 안에 이름·폴더 경로가 있으면 먼저 가려 주세요.
+  - type: input
+    id: mod-version
+    attributes:
+      label: 모드 버전
+      description: "예: v1.0.0 (시작하기.txt 첫 줄, 또는 LogOutput.log의 'Turf Tuner … ready' 줄)"
+    validations:
+      required: true
+  - type: dropdown
+    id: store
+    attributes:
+      label: 게임 판
+      options:
+        - Steam
+        - PC 게임패스(Xbox 앱)
+        - 맥
+        - 기타
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: FM27 버전
+      description: 게임 메인 메뉴나 설정에 표시되는 버전
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: 그래픽 카드와 3D 경기 그래픽 품질
+      description: "예: RTX 4060, 높음. 모르면 비워 두세요."
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어디에서 생긴 문제인가요?
+      options:
+        - 잔디가 안 바뀜
+        - 잔디 모습이 이상함(색, 줄, 경계)
+        - 설정 창이 안 열리거나 안 눌림
+        - 단축키
+        - 저장한 설정이 사라짐
+        - 느려짐, 멈춤
+        - 게임이 튕김(꺼짐)
+        - 설치, 업데이트
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 생긴 일과 기대한 동작
+      description: 어떤 구장과 날씨에서 무엇을 눌렀는지 차례로 적어 주시면 찾기 쉽습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 스크린샷과 기록 파일
+      description: 이 칸에 끌어다 놓아 주세요.
+    validations:
+      required: false
